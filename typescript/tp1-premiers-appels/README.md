@@ -2,10 +2,21 @@
 
 **Durée : 30 minutes.** Jour 1, après le module 1.
 
-## Objectif
+## Ce que vous construisez
 
-- Envoyer un premier message à l'API et lire la réponse.
-- Constater deux choses vues en cours : deux essais ne donnent pas la même réponse, et le modèle ne sait rien de votre atelier.
+Pas encore d'agent : un premier programme qui interroge le modèle, puis le même appel répété cinq fois.
+
+En sortant du TP, vous avez constaté le point de départ de l'application : **le modèle seul ne sait rien de l'atelier**. À la question « Pourquoi la presse 4 s'est-elle arrêtée ce matin ? », il dit qu'il ne sait pas, ou il invente. Tout le reste de la journée consiste à lui donner accès aux données.
+
+Vous repartez aussi avec un environnement qui fonctionne : clé API, dépendances, premier appel réussi.
+
+## Ce que vous travaillez (module 1)
+
+- **L'appel à l'API** : un modèle, une limite de tokens en sortie, une liste de messages. Rien d'autre n'est envoyé.
+- **Les tokens** : ce que le modèle lit et écrit, et ce que vous payez, en entrée et en sortie.
+- **La variabilité** : deux essais du même prompt ne donnent pas la même réponse.
+- **La boîte fermée** : le modèle ne connaît que ses données d'entraînement. Il ignore votre atelier et la date du jour.
+- **Les hallucinations** : quand il ne sait pas, un modèle peut produire une réponse plausible et fausse.
 
 Vous écrivez dans `exercice/`. Une solution est dans `solution/`.
 

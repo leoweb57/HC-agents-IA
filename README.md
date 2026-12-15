@@ -3,6 +3,36 @@
 Dépôt des exercices de la formation « Agents IA » (3 jours).
 Chaque TP existe en **Python** et en **TypeScript** : choisissez votre langage.
 
+## L'application : un agent pour un atelier
+
+Pendant les trois jours, on construit le même agent, et il grandit à chaque TP.
+
+**Le terrain.** Un petit atelier d'injection plastique, inventé pour la formation. Toutes ses données sont fictives et se trouvent dans [`data/`](data/README.md), communes aux deux langages :
+
+- six machines : quatre presses à injecter (P1 à P4), une ligne d'assemblage (A1), une cellule de contrôle (C1) ;
+- les ordres de fabrication (OF) de la semaine, de OF-2228 à OF-2235 ;
+- les arrêts machine, avec leur cause et leur durée ;
+- les contrôles qualité, rattachés aux OF.
+
+Pour l'agent, « aujourd'hui » est le vendredi 13 mars 2026.
+
+**L'utilisateur.** Un chef d'équipe qui pose des questions en français, par exemple :
+
+> Pourquoi la presse 4 s'est-elle arrêtée ce matin, et où en est l'ordre de fabrication qui était en cours ?
+
+**Ce que l'agent sait faire, TP après TP, au jour 1.**
+
+| TP | Ce que l'agent sait faire en sortant | Ce qu'on y travaille |
+|---|---|---|
+| [TP 1](python/tp1-premiers-appels/README.md) | Rien encore : on constate que le modèle seul ne sait rien de l'atelier | L'appel à l'API, les tokens, la variabilité, les hallucinations |
+| [TP 2](python/tp2-boucle-agentique/README.md) | Répondre sur la presse 4, en appelant deux outils | L'outil, l'appel d'outil, la boucle agentique, le coût d'un tour |
+| [TP 3](python/tp3-patterns/README.md) | Faire le bilan de la semaine, de trois façons (code à lire) | Le raisonnement, ReAct, Plan-and-Execute, Reflection |
+| [TP 4](python/tp4-agent-sdk/README.md) | Converser, tracer ses appels, agir avec accord, lire une procédure, dans une interface web | Les pièces d'un agent et l'Agent SDK |
+
+Au jour 2, l'agent se branche sur un serveur MCP et travaille à plusieurs (version 2). Au jour 3, on le sécurise, on le trace et on l'évalue.
+
+Chaque README de TP commence par deux parties : **Ce que vous construisez** (la fonctionnalité de l'agent) et **Ce que vous travaillez** (les notions du module, retrouvées dans le code).
+
 ## Organisation
 
 ```

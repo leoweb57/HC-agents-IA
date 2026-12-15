@@ -2,11 +2,23 @@
 
 **Durée : 35 minutes.** Jour 1, après le module 2.
 
-## Objectif
+## Ce que vous construisez
 
-- Écrire vous-même la boucle d'un agent : appeler le modèle, exécuter l'outil qu'il demande, lui renvoyer le résultat, recommencer.
-- Obtenir enfin la réponse à la question de la presse 4, à partir des données de l'atelier.
-- Reconnaître trois pannes classiques sur du code déjà écrit.
+Le premier agent de l'application. Il reçoit la question d'un chef d'équipe :
+
+> Pourquoi la presse 4 s'est-elle arrêtée ce matin, et où en est l'ordre de fabrication qui était en cours ?
+
+Il décide lui-même d'appeler `lister_arrets`, puis `lire_ordre_fabrication`, et répond à partir des données de l'atelier : la presse 4 s'est arrêtée à 7 h 42 pour un défaut d'éjection, pendant l'OF-2231, qui en est à 1 740 pièces sur 3 000.
+
+Les deux outils sont fournis. Vous écrivez la boucle qui les fait fonctionner.
+
+## Ce que vous travaillez (module 2)
+
+- **L'outil** : un nom, une description et des paramètres pour le modèle, une fonction pour votre code. Le modèle ne voit que le texte de la description.
+- **L'appel d'outil** : le modèle demande (`tool_use`), votre code exécute et renvoie le résultat (`tool_result`). Rien n'est automatique.
+- **La boucle agentique** : appeler, exécuter, renvoyer, recommencer, jusqu'à une réponse en texte ou la limite de tours. C'est le harnais minimal.
+- **La session** : elle grossit à chaque tour, et elle est renvoyée en entier à chaque appel. Chaque tour coûte plus cher que le précédent.
+- **Trois pannes classiques**, dans les énigmes : une description d'outil trop vague, un résultat d'outil trop long, une boucle sans fin.
 
 ## Installation
 

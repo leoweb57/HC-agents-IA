@@ -2,11 +2,28 @@
 
 **Durée : 2 h.** Jour 1, après le module 4.
 
-## Objectif
+## Ce que vous construisez
 
-- Refaire l'agent du TP 2 avec l'Agent SDK, sans écrire la boucle.
-- Lui donner ce qui manque à un agent utilisable : un prompt système soigné, une session, une trace, un outil d'action validé par une personne.
-- Lui parler dans une vraie interface de discussion.
+La version 1 de l'agent d'atelier, utilisable par un chef d'équipe. En sortant du TP, il sait :
+
+- répondre sur les arrêts et les ordres de fabrication, à partir des données ;
+- tenir une conversation : « Et combien de temps a-t-il duré ? » est compris ;
+- afficher chacun de ses appels d'outil ;
+- créer une demande d'intervention, après validation par une personne ;
+- lire une procédure de maintenance ;
+- discuter dans une interface web, sur votre poste.
+
+Vous ne modifiez qu'un fichier, `exercice/agent.py`. Trois programmes déjà écrits s'en servent.
+
+## Ce que vous travaillez (module 4)
+
+- **Les pièces d'un agent** : le prompt système (rôle, contexte, règles, format), les outils, la session, les garde-fous, les traces.
+- **Lire ou agir** : un outil de lecture s'exécute d'office, un outil d'action attend un accord.
+- **L'Agent SDK** : la boucle du TP 2 s'appelle `query`. Vos outils se déclarent avec `@tool` et se regroupent avec `create_sdk_mcp_server`.
+- **Les options de l'agent** : `model`, `system_prompt`, `mcp_servers`, `tools`, `allowed_tools`, `max_turns`.
+- **La session** : `session_id` et `resume` pour reprendre une conversation.
+- **Les garde-fous et les traces** : `can_use_tool` pour la validation, un hook `PreToolUse` pour le journal, la limite de tours.
+- **Un outil intégré du SDK** : `Read`, soumis aux mêmes règles que vos outils.
 
 ## Installation
 
