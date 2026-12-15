@@ -25,6 +25,19 @@ Vous ne modifiez qu'un fichier, `exercice/agent.py`. Trois programmes déjà éc
 - **Les garde-fous et les traces** : `can_use_tool` pour la validation, un hook `PreToolUse` pour le journal, la limite de tours.
 - **Un outil intégré du SDK** : `Read`, soumis aux mêmes règles que vos outils.
 
+## Le lien avec le module 4
+
+Chaque étape met en place une pièce de l'agent vue en cours, avec le mécanisme présenté sur la slide.
+
+| Étape | La pièce | Le mécanisme du SDK | La slide du module 4 |
+|---|---|---|---|
+| 1 à 3 | La boucle et les outils | `query` fait tourner la boucle ; `@tool` déclare un outil, `create_sdk_mcp_server` les regroupe, les options les branchent | « La boucle s'appelle query », « Un outil, c'est une fiche et votre fonction » |
+| 4 | Le prompt système | l'option `system_prompt` | « Le prompt système est un contrat » |
+| 5 | La session | le `session_id` du dernier message, repris avec `resume` | « Sans session, l'agent oublie tout », « session_id et resume » |
+| 6 | La trace | un hook `PreToolUse`, appelé avant chaque outil | « Tracer : un hook par outil, un bilan à la fin » |
+| 7 | Un garde-fou : l'accord avant d'agir | `can_use_tool` pour l'outil d'action, `allowed_tools` pour la lecture | « Trois garde-fous, trois options du SDK » |
+| 8 | Un outil intégré | l'option `tools` avec `Read`, limité par la même fonction de permission | « Un outil, c'est une fiche et votre fonction » |
+
 ## Installation
 
 1. Vérifier que le fichier `.env` à la racine du dépôt contient votre clé API.
