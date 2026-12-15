@@ -15,7 +15,7 @@ const client = new Anthropic();
 
 const reponse = await client.messages.create({
   model: MODELE,
-  max_tokens: 300,
+  max_tokens: 1000, // le raisonnement du modèle compte aussi dans cette limite
   messages: [{ role: "user", content: PROMPT }],
 });
 

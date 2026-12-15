@@ -48,6 +48,7 @@ Repères :
 
 - la méthode à appeler est `client.messages.create({...})` ;
 - elle exige trois paramètres : `model`, `max_tokens`, `messages` ;
+- prévoyez large pour `max_tokens` (1000) : le modèle peut raisonner avant de répondre, et ce raisonnement compte dans la limite. Trop bas, la réponse arrive coupée, ou vide ;
 - la réponse contient une liste de blocs dans `content` ; le texte est dans les blocs dont le `type` vaut `"text"` ;
 - la consommation est dans `usage.input_tokens` et `usage.output_tokens`.
 

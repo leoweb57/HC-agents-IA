@@ -24,7 +24,7 @@ def demander(prompt: str) -> str:
     """Envoie un prompt et renvoie le texte de la réponse."""
     reponse = client.messages.create(
         model=MODELE,
-        max_tokens=200,
+        max_tokens=1000,  # le raisonnement du modèle compte aussi dans cette limite
         messages=[{"role": "user", "content": prompt}],
     )
     return "".join(bloc.text for bloc in reponse.content if bloc.type == "text").strip()

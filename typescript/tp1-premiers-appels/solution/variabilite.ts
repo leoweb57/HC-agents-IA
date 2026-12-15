@@ -19,7 +19,7 @@ const client = new Anthropic();
 async function demander(prompt: string): Promise<string> {
   const reponse = await client.messages.create({
     model: MODELE,
-    max_tokens: 200,
+    max_tokens: 1000, // le raisonnement du modèle compte aussi dans cette limite
     messages: [{ role: "user", content: prompt }],
   });
   return reponse.content
